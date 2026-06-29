@@ -30,7 +30,6 @@ lista_superheroes.add_criterion('real_name', by_real_name)
 lista_superheroes.add_criterion('first_appearance', by_first_appearance)
 
 for hero in superheroes:
-    print(hero['name'])
     lista_superheroes.append(Superhero(hero['name'], hero['alias'], hero['real_name'], hero['short_bio'], hero['first_appearance'], hero['is_villain']))
 
 
